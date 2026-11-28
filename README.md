@@ -104,7 +104,7 @@ research abstracts, wrapped in a Gradio interface with login/session handling.
 
 `Java with DSA for interviews` . `Backend system design (caching, queues, scale)` · `Cloud fundamentals (AWS/Azure)` · `CI/CD & DevOps practices`
 
-## 🎯 What I'm Looking For
+## What I'm Looking For
 
 Roles where **AI and backend engineering meet** — I'm open to:
 - **Software Engineer / Backend Engineer** roles building production systems
