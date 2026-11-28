@@ -100,7 +100,7 @@ research abstracts, wrapped in a Gradio interface with login/session handling.
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 `Java with DSA for interviews` . `Backend system design (caching, queues, scale)` · `Cloud fundamentals (AWS/Azure)` · `CI/CD & DevOps practices`
 
