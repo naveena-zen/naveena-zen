@@ -99,7 +99,7 @@ not just inside notebooks.
 </td>
 </tr>
 <tr>
-<td><b>🗄️ Databases & ORM</b></td>
+<td><b>Databases & ORM</b></td>
 <td>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
