@@ -88,7 +88,7 @@ not just inside notebooks.
 </td>
 </tr>
 <tr>
-<td><b>⚙️ Backend & APIs</b></td>
+<td><b>Backend & APIs</b></td>
 <td>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge" />
