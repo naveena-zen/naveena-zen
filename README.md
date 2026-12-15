@@ -147,10 +147,13 @@ flowchart LR
 </div>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontSize':'18px'},'flowchart':{'wrappingWidth':420,'nodeSpacing':30}}}%%
 flowchart LR
-    P1(["🛡️ <b>AegisGuard</b><br/>Autonomous Security Monitoring<br/>and Threat Investigation Agent<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
-    classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
+    N1(("<b>01</b>")):::num ==> T1(["🛡️ <b>AegisGuard</b><br/>Security Monitoring Agent<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K1(["<b>AGENTIC AI</b><br/>RAG · LLM<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
+    linkStyle 0,1 stroke:#8957E5,stroke-width:5px
+    classDef num fill:#8957E5,stroke:#c4b5fd,stroke-width:4px,color:#ffffff
+    classDef title fill:#1b1233,stroke:#8957E5,stroke-width:4px,color:#ffffff
+    classDef tag fill:#0f2a44,stroke:#2E9EF7,stroke-width:3px,color:#9fd3ff
 ```
 
 **[View repository →](https://github.com/naveena-zen/AegisGuard)** Monitors service telemetry, investigates anomalies with an **LLM tool-calling loop** (Groq / Llama 3.3 70B) grounded in past incidents through **RAG** (`pgvector` HNSW + `all-MiniLM-L6-v2`), and gates containment behind a **deterministic policy engine**. Low confidence escalates to a human analyst.
@@ -165,10 +168,13 @@ flowchart LR
 <br/>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontSize':'18px'},'flowchart':{'wrappingWidth':420,'nodeSpacing':30}}}%%
 flowchart LR
-    P2(["🏠 <b>RentAny</b><br/>Peer-to-Peer Rental Marketplace<br/>with Escrow and Arbitration<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
-    classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
+    N2(("<b>02</b>")):::num ==> T2(["🏠 <b>RentAny</b><br/>P2P Rental Marketplace<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K2(["<b>BACKEND</b><br/>ESCROW · LOCKS<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
+    linkStyle 0,1 stroke:#8957E5,stroke-width:5px
+    classDef num fill:#8957E5,stroke:#c4b5fd,stroke-width:4px,color:#ffffff
+    classDef title fill:#1b1233,stroke:#8957E5,stroke-width:4px,color:#ffffff
+    classDef tag fill:#0f2a44,stroke:#2E9EF7,stroke-width:3px,color:#9fd3ff
 ```
 
 **[View repository →](https://github.com/naveena-zen/rentany-p2p-marketplace)** A full-stack peer-to-peer rental platform across five categories (property, vehicle, equipment, apparel, service) where users negotiate **composable legal contracts**, transact through **escrow**, and resolve disputes via structured **binding arbitration**.
@@ -184,10 +190,13 @@ flowchart LR
 <br/>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontSize':'18px'},'flowchart':{'wrappingWidth':420,'nodeSpacing':30}}}%%
 flowchart LR
-    P3(["📑 <b>VendorIQ</b><br/>AI Vendor Proposal<br/>Intelligence Agent<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
-    classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
+    N3(("<b>03</b>")):::num ==> T3(["📑 <b>VendorIQ</b><br/>Vendor Proposal Intelligence<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K3(["<b>LLM APPS</b><br/>RAG · SCORING<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
+    linkStyle 0,1 stroke:#8957E5,stroke-width:5px
+    classDef num fill:#8957E5,stroke:#c4b5fd,stroke-width:4px,color:#ffffff
+    classDef title fill:#1b1233,stroke:#8957E5,stroke-width:4px,color:#ffffff
+    classDef tag fill:#0f2a44,stroke:#2E9EF7,stroke-width:3px,color:#9fd3ff
 ```
 
 **[View repository →](https://github.com/naveena-zen/vendoriq-procurement-agent)** Turns a stack of vendor PDFs into a ranked, risk-audited, negotiation-ready procurement decision. Claude extracts structured data, a **deterministic Python engine** scores and ranks vendors, and Groq / Llama powers price benchmarking and a **RAG chat** grounded in the uploaded proposals.
@@ -261,18 +270,11 @@ flowchart LR
 
 ## ✦ &nbsp; Open To &nbsp; ✦
 
-</div>
+<sub>Currently looking for roles as</sub>
 
-> [!IMPORTANT]
-> **AI / ML Engineer**<br/>LLM applications, RAG pipelines and agentic systems
-
-> [!IMPORTANT]
-> **Software / Backend Engineer**<br/>Production-grade backend systems and APIs
-
-> [!IMPORTANT]
-> **Data Science / Analyst**<br/>Applied AI and data science work
-
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1&pause=1000000&repeat=false&color=10B981&center=true&vCenter=true&width=900&height=44&lines=AI+%2F+ML+Engineer+%C2%B7+LLM+apps%2C+RAG+and+agentic+systems" alt="AI %2F ML Engineer %C2%B7 LLM apps%2C RAG and agentic systems" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1&pause=1000000&repeat=false&color=10B981&center=true&vCenter=true&width=900&height=44&lines=Software+%2F+Backend+Engineer+%C2%B7+production+systems+and+APIs" alt="Software %2F Backend Engineer %C2%B7 production systems and APIs" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1&pause=1000000&repeat=false&color=10B981&center=true&vCenter=true&width=900&height=44&lines=Data+Science+%2F+Analyst+%C2%B7+applied+AI+and+DS+work" alt="Data Science %2F Analyst %C2%B7 applied AI and DS work" />
 
 <sub>Plus open source and hackathons, always.</sub>
 
