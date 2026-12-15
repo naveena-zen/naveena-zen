@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=46&pause=1000&color=8957E5&center=true&vCenter=true&width=800&height=80&lines=Naveena+D" alt="Naveena D" />
+<h1 align="center">Naveena D</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&height=50&lines=AI+%26+Data+Science+Engineer;Building+Agentic+AI+%2B+RAG+%2B+LLM+Systems;Backend+Engineering+with+FastAPI+%26+Node.js;Open+to+Software+%26+AI+Engineering+Roles" alt="Typing SVG" />
 
@@ -65,6 +65,8 @@ flowchart LR
 <br/>
 
 **🧠 &nbsp;LLMs & NLP**<br/>
+<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
 <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Llama_3-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
 <img src="https://img.shields.io/badge/HuggingFace_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
@@ -75,6 +77,7 @@ flowchart LR
 **⚙️ &nbsp;Backend & APIs**<br/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge" />
+<img src="https://img.shields.io/badge/APScheduler-2E9EF7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
@@ -85,6 +88,7 @@ flowchart LR
 **🗄️ &nbsp;Databases & ORM**<br/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
+<img src="https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
@@ -102,6 +106,7 @@ flowchart LR
 
 **🎨 &nbsp;Frontend**<br/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
 
@@ -138,13 +143,13 @@ flowchart LR
 </div>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'18px'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
 flowchart LR
-    P1{{"🛡️ <b>AegisGuard</b><br/>Autonomous Security Monitoring<br/>and Threat Investigation Agent"}}:::proj
-    classDef proj fill:#2a1a52,stroke:#2E9EF7,stroke-width:4px,color:#ffffff
+    P1(["🛡️ <b>AegisGuard</b><br/>Autonomous Security Monitoring<br/>and Threat Investigation Agent<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
+    classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
 ```
 
-**[AegisGuard →](https://github.com/naveena-zen/AegisGuard)** Monitors service telemetry, investigates anomalies with an **LLM tool-calling loop** (Groq / Llama 3.3 70B) grounded in past incidents through **RAG** (`pgvector` HNSW + `all-MiniLM-L6-v2`), and gates containment behind a **deterministic policy engine**. Low confidence escalates to a human analyst.
+**[View repository →](https://github.com/naveena-zen/AegisGuard)** Monitors service telemetry, investigates anomalies with an **LLM tool-calling loop** (Groq / Llama 3.3 70B) grounded in past incidents through **RAG** (`pgvector` HNSW + `all-MiniLM-L6-v2`), and gates containment behind a **deterministic policy engine**. Low confidence escalates to a human analyst.
 
 - LLM is **read-only**, with four diagnostic tools
 - Auto-action only if **confidence ≥ 80%** and the service is allowlisted
@@ -153,43 +158,43 @@ flowchart LR
 
 <sub>Agentic AI · RAG · LLM · FastAPI · SQLAlchemy (async) · PostgreSQL/pgvector · React · Docker</sub>
 
+<br/>
+
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'15px'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
 flowchart LR
-    A(["Telemetry<br/>Anomaly"]):::a --> B(["Phase 1: LLM Investigation<br/>read-only tools"]):::b
-    B <--> C[("RAG: Past Incidents<br/>pgvector")]:::c
-    B --> D(["Phase 2: Policy Gate<br/>confidence + allowlist"]):::d
-    D -->|approved| E(["Auto-Mitigation"]):::e
-    D -->|rejected| F(["Escalate to Analyst"]):::f
-    E --> C
-    classDef a fill:#2a1a52,stroke:#8957E5,stroke-width:2px,color:#ffffff
-    classDef b fill:#2a1a52,stroke:#2E9EF7,stroke-width:3px,color:#ffffff
-    classDef c fill:#14101f,stroke:#4B8BBE,stroke-width:2px,color:#ffffff
-    classDef d fill:#2a1a52,stroke:#f59e0b,stroke-width:3px,color:#ffffff
-    classDef e fill:#12301f,stroke:#10b981,stroke-width:2px,color:#ffffff
-    classDef f fill:#3a1020,stroke:#ec4899,stroke-width:2px,color:#ffffff
+    P2(["🏛️ <b>TN Scheme Agent</b><br/>Tamil Nadu Citizen Service<br/>Agentic RAG Assistant<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
+    classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
 ```
 
-<br/>
+**[View repository →](https://github.com/naveena-zen/tn-scheme-agent)** A bilingual (English and Tamil) chatbot and voice assistant that helps citizens discover Tamil Nadu government schemes, check eligibility and track applications, using multi-agent orchestration with **Gemini function-calling** and **pgvector retrieval**.
 
-![Orchestrix](https://img.shields.io/badge/⚙️_ORCHESTRIX-Full--Stack_Workflow_Automation_Engine-ec4899?style=for-the-badge&labelColor=4B2A85)
+- Multi-step tool chain: search schemes, check eligibility, fetch documents, track status, with a visible **reasoning trace**
+- **RAG** over embedded scheme passages using cosine-similarity search
+- Criterion-by-criterion eligibility engine (age, income, community, district, occupation)
+- Scheduled scraper auto-detects new schemes; a notification agent alerts eligible citizens through Firebase push
+- Voice input and output through Google Cloud STT/TTS, JWT auth and an admin console
 
-**[Orchestrix →](https://github.com/naveena-zen/orchestrix)** A rule-driven workflow platform with approval pipelines, conditional routing and loop-safe execution. Rules are evaluated by a **custom tokenizer and recursive-descent parser**, so there is no `eval()` anywhere.
-
-- Hand-written parser for safe rule evaluation
-- Approval pipelines and conditional routing
-- Loop-safe workflow execution
-- Built for a full-stack engineering challenge
-
-<sub>React · Node.js/Express · PostgreSQL · Prisma</sub>
+<sub>Agentic AI · RAG · Gemini · Node.js/Express · PostgreSQL/pgvector · React · Tailwind CSS</sub>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=10B981&width=700&height=45&lines=%F0%9F%93%9D+Research+Abstract+Summarizer" alt="Research Abstract Summarizer" />
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
+flowchart LR
+    P3(["📦 <b>SupplySense</b><br/>AI Supply Chain Risk and<br/>Inventory Intelligence<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
+    classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
+```
 
-**Transformer-based NLP summarization tool.** Condenses research abstracts with `facebook/bart-large-cnn`, served through a Gradio interface with login and session handling.
+**[View repository →](https://github.com/naveena-zen/SupplySense)** Built for an AI Agent Hackathon: a scheduled monitor agent audits live inventory, supplier and shipment data and persists **auditable decisions**, while a reactive agent answers operations questions through a **hand-rolled tool-use loop**.
 
-<sub>HuggingFace Transformers · Gradio · Python</sub>
+- Autonomous monitor agent on an APScheduler job, writing structured alerts to PostgreSQL
+- Reactive ops agent with a capped multi-turn loop and an expandable thought-trace chat
+- Shared pure-Python reasoning core pre-computes stockout and supplier-risk metrics to ground the LLM
+- Claude API as primary model with a Groq Llama fallback adapter
+- Alembic migrations, pytest suite and one-command Docker Compose boot
+
+<sub>Agentic AI · LLM · FastAPI · SQLAlchemy · PostgreSQL · APScheduler · React · Docker</sub>
 
 ---
 
@@ -261,17 +266,14 @@ flowchart LR
 
 </div>
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'17px'}}}%%
-flowchart LR
-    O1{{"🤖 <b>AI / ML Engineer</b><br/>LLM apps, RAG and<br/>agentic systems"}}:::o1
-    O2(["⚙️ <b>Software / Backend Engineer</b><br/>production systems"]):::o2
-    O3[("📊 <b>Data Science / Analyst</b><br/>applied AI and DS work")]:::o3
-    O1 ~~~ O2 ~~~ O3
-    classDef o1 fill:#4B2A85,stroke:#8957E5,stroke-width:4px,color:#ffffff
-    classDef o2 fill:#0d1b2e,stroke:#2E9EF7,stroke-width:3px,stroke-dasharray:8 5,color:#ffffff
-    classDef o3 fill:#12301f,stroke:#10b981,stroke-width:5px,color:#ffffff
-```
+> [!IMPORTANT]
+> **AI / ML Engineer**<br/>LLM applications, RAG pipelines and agentic systems
+
+> [!IMPORTANT]
+> **Software / Backend Engineer**<br/>Production-grade backend systems and APIs
+
+> [!IMPORTANT]
+> **Data Science / Analyst**<br/>Applied AI and data science work
 
 <div align="center">
 
