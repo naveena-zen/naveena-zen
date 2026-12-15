@@ -91,6 +91,8 @@ flowchart LR
 <img src="https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 
 <br/>
 
@@ -101,6 +103,7 @@ flowchart LR
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
 
 <br/>
 
@@ -129,6 +132,7 @@ flowchart LR
 **🚢 &nbsp;DevOps & Tooling**<br/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 
@@ -163,48 +167,44 @@ flowchart LR
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
 flowchart LR
-    P2(["🏛️ <b>TN Scheme Agent</b><br/>Tamil Nadu Citizen Service<br/>Agentic RAG Assistant<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
+    P2(["🏠 <b>RentAny</b><br/>Peer-to-Peer Rental Marketplace<br/>with Escrow and Arbitration<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
     classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
 ```
 
-**[View repository →](https://github.com/naveena-zen/tn-scheme-agent)** A bilingual (English and Tamil) chatbot and voice assistant that helps citizens discover Tamil Nadu government schemes, check eligibility and track applications, using multi-agent orchestration with **Gemini function-calling** and **pgvector retrieval**.
+**[View repository →](https://github.com/naveena-zen/rentany-p2p-marketplace)** A full-stack peer-to-peer rental platform across five categories (property, vehicle, equipment, apparel, service) where users negotiate **composable legal contracts**, transact through **escrow**, and resolve disputes via structured **binding arbitration**.
 
-- Multi-step tool chain: search schemes, check eligibility, fetch documents, track status, with a visible **reasoning trace**
-- **RAG** over embedded scheme passages using cosine-similarity search
-- Criterion-by-criterion eligibility engine (age, income, community, district, occupation)
-- Scheduled scraper auto-detects new schemes; a notification agent alerts eligible citizens through Firebase push
-- Voice input and output through Google Cloud STT/TTS, JWT auth and an admin console
+- **2-tier booking lock** with a Redis `SETNX` distributed mutex (in-memory fallback) to prevent double bookings
+- **Solidity escrow contract** (`RentalEscrow`) with a Hardhat and Chai test suite
+- Contract templates built from composable clauses: deposit, late fee, cancellation window, damage liability, arbitration
+- Role-based flows for owners, renters and arbitrator admins
+- Load-tested with a 100-concurrent-request benchmark; 130+ commits of iteration
 
-<sub>Agentic AI · RAG · Gemini · Node.js/Express · PostgreSQL/pgvector · React · Tailwind CSS</sub>
+<sub>TypeScript · PostgreSQL · Redis · Solidity · Hardhat</sub>
 
 <br/>
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'17px'},'flowchart':{'wrappingWidth':520}}}%%
 flowchart LR
-    P3(["📦 <b>SupplySense</b><br/>AI Supply Chain Risk and<br/>Inventory Intelligence<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
+    P3(["📑 <b>VendorIQ</b><br/>AI Vendor Proposal<br/>Intelligence Agent<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::proj
     classDef proj fill:#2a1a52,stroke:#8957E5,stroke-width:4px,color:#ffffff
 ```
 
-**[View repository →](https://github.com/naveena-zen/SupplySense)** Built for an AI Agent Hackathon: a scheduled monitor agent audits live inventory, supplier and shipment data and persists **auditable decisions**, while a reactive agent answers operations questions through a **hand-rolled tool-use loop**.
+**[View repository →](https://github.com/naveena-zen/vendoriq-procurement-agent)** Turns a stack of vendor PDFs into a ranked, risk-audited, negotiation-ready procurement decision. Claude extracts structured data, a **deterministic Python engine** scores and ranks vendors, and Groq / Llama powers price benchmarking and a **RAG chat** grounded in the uploaded proposals.
 
-- Autonomous monitor agent on an APScheduler job, writing structured alerts to PostgreSQL
-- Reactive ops agent with a capped multi-turn loop and an expandable thought-trace chat
-- Shared pure-Python reasoning core pre-computes stockout and supplier-risk metrics to ground the LLM
-- Claude API as primary model with a Groq Llama fallback adapter
-- Alembic migrations, pytest suite and one-command Docker Compose boot
+- **Hybrid AI routing:** Claude for extraction, risk redlines, summaries and negotiation emails; Groq for fast benchmarking and chat
+- Scoring is deterministic and mirrored in JavaScript for a **live what-if simulator**, so re-weighting re-ranks vendors with no server call
+- Hybrid rule-based and LLM risk detection with suggested contract redlines
+- Excel, Markdown and Ariba/Coupa-style JSON export, approval sign-off and an audit log
+- Heuristic fallback mode so the app runs end to end without API keys
 
-<sub>Agentic AI · LLM · FastAPI · SQLAlchemy · PostgreSQL · APScheduler · React · Docker</sub>
+<sub>LLM · RAG · FastAPI · SQLAlchemy · PostgreSQL/SQLite · React · Vite · Claude API · Groq</sub>
 
 ---
 
 <div align="center">
 
 ## ✦ &nbsp; Certifications &nbsp; ✦
-
-<sub>Subject on the <b>purple</b> side, issuer on the colored side</sub>
-
-<br/>
 
 <img src="https://img.shields.io/badge/Java_Full_Stack-Wipro_TalentNext_2026-ec4899?style=for-the-badge&labelColor=4B2A85&logo=openjdk&logoColor=white" alt="Java Full Stack - Wipro TalentNext 2026" /><br/><br/>
 <img src="https://img.shields.io/badge/Cloud_Digital_Leader_Track-Google_Cloud-4285F4?style=for-the-badge&labelColor=4B2A85&logo=googlecloud&logoColor=white" alt="Cloud Digital Leader Track - Google Cloud" /><br/><br/>
@@ -215,9 +215,6 @@ flowchart LR
 <img src="https://img.shields.io/badge/Python_for_Data_Science_(Elite)-NPTEL-f43f5e?style=for-the-badge&labelColor=4B2A85&logo=python&logoColor=white" alt="Python for Data Science (Elite) - NPTEL" /><br/><br/>
 <img src="https://img.shields.io/badge/Data_Visualization_with_Tableau-Infosys-E97627?style=for-the-badge&labelColor=4B2A85&logo=tableau&logoColor=white" alt="Data Visualization with Tableau - Infosys" />
 
-<br/>
-
-<sub>Wipro TalentNext · Digital Skills Readiness Program · July to October 2026 · Cert ID: TNext-SE-2026-J_261160012</sub>
 
 </div>
 
