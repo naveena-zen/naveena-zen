@@ -10,8 +10,6 @@
 ![Backend](https://img.shields.io/badge/⚙️_Backend-009688?style=for-the-badge&labelColor=0d1117)
 ![Status](https://img.shields.io/badge/●_Open_to_Work-2EA043?style=for-the-badge&labelColor=0d1117)
 
-<img src="https://komarev.com/ghpvc/?username=naveena-zen&label=Profile+Views&color=8957E5&style=flat-square" alt="views" />
-
 <br/>
 
 ### ✦ &nbsp; A N &nbsp; I N T R O D U C T I O N &nbsp; ✦
@@ -29,10 +27,10 @@ not just inside notebooks.
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'16px'}}}%%
 flowchart LR
-    A1(["🎓 <b>Education</b><br/>Final-year B.Tech<br/>AI and Data Science"]):::p1
-    A2(["🧠 <b>Core Strengths</b><br/>Agentic AI, RAG, LLMs<br/>Backend Systems, DSA"]):::p2
-    A3(["🏆 <b>GitHub Recognition</b><br/>Pull Shark<br/>Pair Extraordinaire<br/>Quickdraw"]):::p3
-    A4(["🌱 <b>How I Learn</b><br/>By shipping:<br/>hackathons and<br/>independent builds"]):::p4
+    A1(["🎓 <b>Education</b><br/>Final-year B.Tech<br/>AI and Data Science<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::p1
+    A2(["🧠 <b>Core Strengths</b><br/>Agentic AI, RAG, LLMs<br/>Backend Systems<br/>DSA and Algorithms<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::p2
+    A3(["🏆 <b>GitHub Recognition</b><br/>Pull Shark<br/>Pair Extraordinaire<br/>Quickdraw<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::p3
+    A4(["🌱 <b>How I Learn</b><br/>By shipping through<br/>hackathons and<br/>independent builds<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::p4
     A1 ~~~ A2 ~~~ A3 ~~~ A4
     classDef p1 fill:#2a1a52,stroke:#2E9EF7,stroke-width:3px,color:#ffffff
     classDef p2 fill:#2a1a52,stroke:#ec4899,stroke-width:3px,color:#ffffff
@@ -142,8 +140,8 @@ flowchart LR
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'18px'}}}%%
 flowchart LR
-    P1(["🛡️ <b>AegisGuard</b><br/>Autonomous Security Monitoring and Threat Investigation Agent"]):::proj
-    classDef proj fill:#2a1a52,stroke:#2E9EF7,stroke-width:3px,color:#ffffff
+    P1{{"🛡️ <b>AegisGuard</b><br/>Autonomous Security Monitoring<br/>and Threat Investigation Agent"}}:::proj
+    classDef proj fill:#2a1a52,stroke:#2E9EF7,stroke-width:4px,color:#ffffff
 ```
 
 **[AegisGuard →](https://github.com/naveena-zen/AegisGuard)** Monitors service telemetry, investigates anomalies with an **LLM tool-calling loop** (Groq / Llama 3.3 70B) grounded in past incidents through **RAG** (`pgvector` HNSW + `all-MiniLM-L6-v2`), and gates containment behind a **deterministic policy engine**. Low confidence escalates to a human analyst.
@@ -174,12 +172,7 @@ flowchart LR
 
 <br/>
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'18px'}}}%%
-flowchart LR
-    P2(["⚙️ <b>Orchestrix</b><br/>Full-Stack Workflow Automation Engine"]):::proj
-    classDef proj fill:#2a1a52,stroke:#ec4899,stroke-width:3px,color:#ffffff
-```
+![Orchestrix](https://img.shields.io/badge/⚙️_ORCHESTRIX-Full--Stack_Workflow_Automation_Engine-ec4899?style=for-the-badge&labelColor=4B2A85)
 
 **[Orchestrix →](https://github.com/naveena-zen/orchestrix)** A rule-driven workflow platform with approval pipelines, conditional routing and loop-safe execution. Rules are evaluated by a **custom tokenizer and recursive-descent parser**, so there is no `eval()` anywhere.
 
@@ -192,14 +185,9 @@ flowchart LR
 
 <br/>
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'18px'}}}%%
-flowchart LR
-    P3(["📝 <b>Research Abstract Summarizer</b><br/>Transformer-based NLP summarization tool"]):::proj
-    classDef proj fill:#2a1a52,stroke:#10b981,stroke-width:3px,color:#ffffff
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=10B981&width=700&height=45&lines=%F0%9F%93%9D+Research+Abstract+Summarizer" alt="Research Abstract Summarizer" />
 
-Condenses research abstracts with `facebook/bart-large-cnn`, served through a Gradio interface with login and session handling.
+**Transformer-based NLP summarization tool.** Condenses research abstracts with `facebook/bart-large-cnn`, served through a Gradio interface with login and session handling.
 
 <sub>HuggingFace Transformers · Gradio · Python</sub>
 
@@ -209,41 +197,22 @@ Condenses research abstracts with `facebook/bart-large-cnn`, served through a Gr
 
 ## ✦ &nbsp; Certifications &nbsp; ✦
 
-<sub>8 credentials across Full Stack, Cloud, Security, AI/ML and Data</sub>
+<sub>Subject on the <b>purple</b> side, issuer on the colored side</sub>
 
-</div>
+<br/>
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'16px'}}}%%
-flowchart LR
-    C1(["<b>Java Full Stack</b><br/>Wipro TalentNext<br/>Jul to Oct 2026"]):::c1
-    C2(["<b>Cloud Digital Leader Track</b><br/>Google Cloud"]):::c2
-    C3(["<b>Junior Cybersecurity Analyst</b><br/>Cisco"]):::c3
-    C4(["<b>Applied Generative AI</b><br/>Infosys"]):::c4
-    C1 ~~~ C2 ~~~ C3 ~~~ C4
-    classDef c1 fill:#4B2A85,stroke:#ec4899,stroke-width:4px,color:#ffffff
-    classDef c2 fill:#4B2A85,stroke:#4285F4,stroke-width:4px,color:#ffffff
-    classDef c3 fill:#4B2A85,stroke:#1BA0D7,stroke-width:4px,color:#ffffff
-    classDef c4 fill:#4B2A85,stroke:#f59e0b,stroke-width:4px,color:#ffffff
-```
+<img src="https://img.shields.io/badge/Java_Full_Stack-Wipro_TalentNext_2026-ec4899?style=for-the-badge&labelColor=4B2A85&logo=openjdk&logoColor=white" alt="Java Full Stack - Wipro TalentNext 2026" /><br/><br/>
+<img src="https://img.shields.io/badge/Cloud_Digital_Leader_Track-Google_Cloud-4285F4?style=for-the-badge&labelColor=4B2A85&logo=googlecloud&logoColor=white" alt="Cloud Digital Leader Track - Google Cloud" /><br/><br/>
+<img src="https://img.shields.io/badge/Junior_Cybersecurity_Analyst-Cisco-1BA0D7?style=for-the-badge&labelColor=4B2A85&logo=cisco&logoColor=white" alt="Junior Cybersecurity Analyst - Cisco" /><br/><br/>
+<img src="https://img.shields.io/badge/Applied_Generative_AI-Infosys-f59e0b?style=for-the-badge&labelColor=4B2A85&logo=openai&logoColor=white" alt="Applied Generative AI - Infosys" /><br/><br/>
+<img src="https://img.shields.io/badge/Deep_Learning_(Elite)-NPTEL-10b981?style=for-the-badge&labelColor=4B2A85&logo=readthedocs&logoColor=white" alt="Deep Learning (Elite) - NPTEL" /><br/><br/>
+<img src="https://img.shields.io/badge/Machine_Learning-NPTEL-14b8a6?style=for-the-badge&labelColor=4B2A85&logo=readthedocs&logoColor=white" alt="Machine Learning - NPTEL" /><br/><br/>
+<img src="https://img.shields.io/badge/Python_for_Data_Science_(Elite)-NPTEL-f43f5e?style=for-the-badge&labelColor=4B2A85&logo=python&logoColor=white" alt="Python for Data Science (Elite) - NPTEL" /><br/><br/>
+<img src="https://img.shields.io/badge/Data_Visualization_with_Tableau-Infosys-E97627?style=for-the-badge&labelColor=4B2A85&logo=tableau&logoColor=white" alt="Data Visualization with Tableau - Infosys" />
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontSize':'16px'}}}%%
-flowchart LR
-    C5(["<b>Deep Learning</b><br/>NPTEL · Elite"]):::c5
-    C6(["<b>Machine Learning</b><br/>NPTEL"]):::c6
-    C7(["<b>Python for Data Science</b><br/>NPTEL · Elite"]):::c7
-    C8(["<b>Data Visualization with Tableau</b><br/>Infosys"]):::c8
-    C5 ~~~ C6 ~~~ C7 ~~~ C8
-    classDef c5 fill:#4B2A85,stroke:#10b981,stroke-width:4px,color:#ffffff
-    classDef c6 fill:#4B2A85,stroke:#14b8a6,stroke-width:4px,color:#ffffff
-    classDef c7 fill:#4B2A85,stroke:#f43f5e,stroke-width:4px,color:#ffffff
-    classDef c8 fill:#4B2A85,stroke:#E97627,stroke-width:4px,color:#ffffff
-```
+<br/>
 
-<div align="center">
-
-<sub>Wipro TalentNext · Digital Skills Readiness Program · Cert ID: TNext-SE-2026-J_261160012</sub>
+<sub>Wipro TalentNext · Digital Skills Readiness Program · July to October 2026 · Cert ID: TNext-SE-2026-J_261160012</sub>
 
 </div>
 
@@ -258,12 +227,12 @@ flowchart LR
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'16px'}}}%%
 flowchart LR
-    L1(["🐍 <b>Python</b><br/>going deeper,<br/>beyond coursework"]):::l1
-    L2(["☕ <b>Java + DSA</b><br/>interview-grade<br/>problem solving"]):::l2
-    L3(["🏗️ <b>System Design</b><br/>caching, queues,<br/>scale"]):::l3
-    L4(["☁️ <b>Cloud</b><br/>AWS / Azure<br/>fundamentals"]):::l4
-    L5(["🔁 <b>CI/CD</b><br/>DevOps<br/>practices"]):::l5
-    L6(["🌍 <b>Open Source</b><br/>contributions and<br/>hackathons"]):::l6
+    L1(["🐍 <b>Python</b><br/>going deeper,<br/>beyond coursework<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::l1
+    L2(["☕ <b>Java + DSA</b><br/>interview-grade<br/>problem solving<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::l2
+    L3(["🏗️ <b>System Design</b><br/>caching, queues,<br/>scale<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::l3
+    L4(["☁️ <b>Cloud</b><br/>AWS / Azure<br/>fundamentals<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::l4
+    L5(["🔁 <b>CI/CD</b><br/>DevOps<br/>practices<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::l5
+    L6(["🌍 <b>Open Source</b><br/>contributions and<br/>hackathons<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::l6
     L1 ~~~ L2 ~~~ L3
     L4 ~~~ L5 ~~~ L6
     L1 ~~~ L4
@@ -295,13 +264,13 @@ flowchart LR
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'17px'}}}%%
 flowchart LR
-    O1(["🤖 <b>AI / ML Engineer</b><br/>LLM apps, RAG and<br/>agentic systems"]):::o1
+    O1{{"🤖 <b>AI / ML Engineer</b><br/>LLM apps, RAG and<br/>agentic systems"}}:::o1
     O2(["⚙️ <b>Software / Backend Engineer</b><br/>production systems"]):::o2
-    O3(["📊 <b>Data Science / Analyst</b><br/>applied AI and DS work"]):::o3
+    O3[("📊 <b>Data Science / Analyst</b><br/>applied AI and DS work")]:::o3
     O1 ~~~ O2 ~~~ O3
-    classDef o1 fill:#2a1a52,stroke:#8957E5,stroke-width:3px,color:#ffffff
-    classDef o2 fill:#2a1a52,stroke:#2E9EF7,stroke-width:3px,color:#ffffff
-    classDef o3 fill:#2a1a52,stroke:#10b981,stroke-width:3px,color:#ffffff
+    classDef o1 fill:#4B2A85,stroke:#8957E5,stroke-width:4px,color:#ffffff
+    classDef o2 fill:#0d1b2e,stroke:#2E9EF7,stroke-width:3px,stroke-dasharray:8 5,color:#ffffff
+    classDef o3 fill:#12301f,stroke:#10b981,stroke-width:5px,color:#ffffff
 ```
 
 <div align="center">
