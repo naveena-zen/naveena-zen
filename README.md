@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 align="center">Naveena D</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Righteous&weight=900&size=68&duration=1&pause=1000000&repeat=false&color=8957E5&center=true&vCenter=true&width=900&height=110&lines=Naveena+D" alt="Naveena D" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&height=50&lines=AI+%26+Data+Science+Engineer;Building+Agentic+AI+%2B+RAG+%2B+LLM+Systems;Backend+Engineering+with+FastAPI+%26+Node.js;Open+to+Software+%26+AI+Engineering+Roles" alt="Typing SVG" />
 
