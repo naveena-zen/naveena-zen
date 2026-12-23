@@ -189,7 +189,7 @@ flowchart LR
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'18px'},'flowchart':{'wrappingWidth':420,'nodeSpacing':30}}}%%
 flowchart LR
-    N3(("<b>03</b>")):::num ==> T3(["📑 <b>VendorIQ</b><br/>Vendor Proposal Intelligence<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K3(["<b>LLM APPS</b><br/>RAG · SCORING<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
+    N3(("<b>03</b>")):::num ==> T3(["<b>VendorIQ</b><br/>Vendor Proposal Intelligence<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K3(["<b>LLM APPS</b><br/>RAG · SCORING<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
     linkStyle 0,1 stroke:#8957E5,stroke-width:5px
     classDef num fill:#8957E5,stroke:#c4b5fd,stroke-width:4px,color:#ffffff
     classDef title fill:#1b1233,stroke:#8957E5,stroke-width:4px,color:#ffffff
