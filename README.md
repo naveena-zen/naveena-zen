@@ -167,7 +167,7 @@ flowchart LR
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'18px'},'flowchart':{'wrappingWidth':420,'nodeSpacing':30}}}%%
 flowchart LR
-    N2(("<b>02</b>")):::num ==> T2(["🏠 <b>RentAny</b><br/>P2P Rental Marketplace<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K2(["<b>BACKEND</b><br/>ESCROW · LOCKS<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
+    N2(("<b>02</b>")):::num ==> T2(["<b>RentAny</b><br/>P2P Rental Marketplace<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K2(["<b>BACKEND</b><br/>ESCROW · LOCKS<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
     linkStyle 0,1 stroke:#8957E5,stroke-width:5px
     classDef num fill:#8957E5,stroke:#c4b5fd,stroke-width:4px,color:#ffffff
     classDef title fill:#1b1233,stroke:#8957E5,stroke-width:4px,color:#ffffff
