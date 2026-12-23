@@ -146,7 +146,7 @@ flowchart LR
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontSize':'18px'},'flowchart':{'wrappingWidth':420,'nodeSpacing':30}}}%%
 flowchart LR
-    N1(("<b>01</b>")):::num ==> T1(["🛡️ <b>AegisGuard</b><br/>Security Monitoring Agent<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K1(["<b>AGENTIC AI</b><br/>RAG · LLM<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
+    N1(("<b>01</b>")):::num ==> T1(["<b>AegisGuard</b><br/>Security Monitoring Agent<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::title ==> K1(["<b>AGENTIC AI</b><br/>RAG · LLM<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]):::tag
     linkStyle 0,1 stroke:#8957E5,stroke-width:5px
     classDef num fill:#8957E5,stroke:#c4b5fd,stroke-width:4px,color:#ffffff
     classDef title fill:#1b1233,stroke:#8957E5,stroke-width:4px,color:#ffffff
