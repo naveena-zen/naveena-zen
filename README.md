@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&height=50&lines=AI+%26+Data+Science+Engineer;Building+Agentic+AI+%2B+RAG+%2B+LLM+Systems;Backend+Engineering+with+FastAPI+%26+Node.js;Open+to+Software+%26+AI+Engineering+Roles" alt="Typing SVG" />
 
 ![Agentic AI](https://img.shields.io/badge/🤖_Agentic_AI-412991?style=for-the-badge&labelColor=0d1117)
-![RAG](https://img.shields.io/badge/🔎_RAG-4B8BBE?style=for-the-badge&labelColor=0d1117)
+![RAG](https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge&labelColor=0d1117)
 ![LLM](https://img.shields.io/badge/LLM_Apps-2E9EF7?style=for-the-badge&labelColor=0d1117)
 ![Backend](https://img.shields.io/badge/Backend-009688?style=for-the-badge&labelColor=0d1117)
 ![Status](https://img.shields.io/badge/●_Open_to_Work-2EA043?style=for-the-badge&labelColor=0d1117)
