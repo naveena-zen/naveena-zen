@@ -7,7 +7,7 @@
 ![Agentic AI](https://img.shields.io/badge/🤖_Agentic_AI-412991?style=for-the-badge&labelColor=0d1117)
 ![RAG](https://img.shields.io/badge/🔎_RAG-4B8BBE?style=for-the-badge&labelColor=0d1117)
 ![LLM](https://img.shields.io/badge/🧠_LLM_Apps-2E9EF7?style=for-the-badge&labelColor=0d1117)
-![Backend](https://img.shields.io/badge/⚙️_Backend-009688?style=for-the-badge&labelColor=0d1117)
+![Backend](https://img.shields.io/badge/Backend-009688?style=for-the-badge&labelColor=0d1117)
 ![Status](https://img.shields.io/badge/●_Open_to_Work-2EA043?style=for-the-badge&labelColor=0d1117)
 
 <br/>
