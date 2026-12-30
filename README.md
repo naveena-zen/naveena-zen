@@ -63,7 +63,7 @@ flowchart LR
 
 <br/>
 
-**🧠 &nbsp;LLMs & NLP**<br/>
+**&nbsp;LLMs & NLP**<br/>
 <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
 <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
