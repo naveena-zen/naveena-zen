@@ -51,7 +51,6 @@ flowchart LR
 **🤖 &nbsp;Agentic AI**<br/>
 <img src="https://img.shields.io/badge/LLM_Agents-412991?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/Tool_Calling-2E9EF7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Policy_Gated_Actions-8957E5?style=for-the-badge" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
 
 <br/>
