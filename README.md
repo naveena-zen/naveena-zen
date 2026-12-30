@@ -55,7 +55,7 @@ flowchart LR
 
 <br/>
 
-**🔎 &nbsp;RAG & Vector Search**<br/>
+**&nbsp;RAG & Vector Search**<br/>
 <img src="https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge&logo=vectorworks&logoColor=white" />
 <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/HNSW_Index-4169E1?style=for-the-badge" />
