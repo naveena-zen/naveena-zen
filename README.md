@@ -112,7 +112,7 @@ flowchart LR
 
 <br/>
 
-**📊 &nbsp;Analytics & Design**<br/>
+**&nbsp;Analytics & Design**<br/>
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 
