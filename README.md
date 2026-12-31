@@ -83,7 +83,7 @@ flowchart LR
 
 <br/>
 
-**🗄️ &nbsp;Databases & ORM**<br/>
+**&nbsp;Databases & ORM**<br/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
 <img src="https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge" />
